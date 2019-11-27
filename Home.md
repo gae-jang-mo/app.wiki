@@ -3,7 +3,7 @@
   - [11월 26일 화요일 - 프로젝트 계획](https://github.com/gae-jang-mo/api-server/wiki/%5B11%EC%9B%94-26%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 
 - **[데일리]**
-  - [11월 27일]()
+  - [11월 27일](https://github.com/gae-jang-mo/api-server/wiki/11-27)
 
 - **[기술 & 이슈 정리]**
 
