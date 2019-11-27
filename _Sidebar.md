@@ -1,3 +1,8 @@
 - **[회의록]**
   - [11월 26일 화요일 - 팀 규칙 및 컨벤션 정리](https://github.com/gae-jang-mo/api-server/wiki/%5B11%EC%9B%94-26%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC%5D-%ED%8C%80-%EA%B7%9C%EC%B9%99-%EB%B0%8F-%EC%BB%A8%EB%B2%A4%EC%85%98-%EC%A0%95%EB%A6%AC)
   - [11월 26일 화요일 - 프로젝트 계획](https://github.com/gae-jang-mo/api-server/wiki/%5B11%EC%9B%94-26%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B3%84%ED%9A%8D)
+
+- **[데일리]**
+  - [11월 27일](https://github.com/gae-jang-mo/api-server/wiki/11%EC%9B%94-27%EC%9D%BC)
+
+- **[기술 & 이슈 정리]**
