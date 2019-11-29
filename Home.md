@@ -6,6 +6,7 @@
   - [11월 27일](https://github.com/gae-jang-mo/api-server/wiki/11%EC%9B%94-27%EC%9D%BC)
 
 - **[기술 & 이슈 정리]**
+  - [Webpack을 배워서 남주자](https://github.com/gae-jang-mo/app/wiki/Webpack%EC%9D%84-%EB%B0%B0%EC%9B%8C%EC%84%9C-%EB%82%A8%EC%A3%BC%EC%9E%90)
 
 
 
