@@ -1,7 +1,5 @@
 # 1. 모듈화
 
-index.html
-
     <!DOCTYPE html>
     <html>
     <head>
@@ -16,6 +14,7 @@ index.html
         </script>
     </body>
     </html>
+↑ index.html
 
 만약, `welcome()`이라는 메서드를 다른 페이지에서도 사용하게 된다면 같은 코드를 중복해서 정의해 주어야 함!
 
@@ -33,10 +32,13 @@ index.html
         <script src="./greeting.js"></script>
     </body>
     </html>
+↑ index.html
+<br>
 
     function welcome() {
     		return 'Hello world'
     }
+↑ greeting.js
 <br><br>
 
 # 2. Webpack 개념
@@ -64,9 +66,7 @@ Webpack은 컴파일 과정을 통해 의존관계에 있는 모듈을 엮어서
 
 1. 의존 모듈이 하나의 파일로 번들링되기 때문에 별도의 모듈 로더가 필요 없음
 2. html 파일에서 script 태그로 다수의 자바스크립트 파일을 로드해야 하는 번거로움을 줄일 수 있음
-
     <img width="500" src="https://user-images.githubusercontent.com/25656510/69843803-65370180-12ac-11ea-838d-28910b046853.png">
-
 3. 모듈 시스템 관리
 4. 로더 사용
 5. 빠른 컴파일
@@ -142,6 +142,7 @@ Webpack이 이해할 수 있는 건 자바스크립트, Json 파일 뿐이라 �
       mode: 'production'
     };
     `
+    
 
 ### Browser Compatibility
 
@@ -183,13 +184,13 @@ Webpack은 기본적으로 Node.js가 설치된 환경에서 사용할 수 있�
         };
 
 3. html 파일에 번들링된 js 파일 적용하기
-4. devserver 띄우기
-5. 배포용으로 컴파일하기
+4. 배포용으로 컴파일하기
 
         # 컴파일 돼서 output으로 설정한 경로에 컴파일된 파일이 생성됨
         npm webpack
 
----
+<br>
+
 
 # 4. 참고 사이트
 
