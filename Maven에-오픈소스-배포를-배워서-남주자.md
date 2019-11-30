@@ -135,7 +135,7 @@ This is because jcenter() is superior to mavenCentral() in terms of performance 
 
 그리고 publish scope에 아이디와 api key를 넣을 수 있습니다. 헌데 깃허브에 고대로 키가 올라가기 때문에 그렇게 하면 안되겠죠. 시스템 변수를 명령어를 칠 때 넣는 방식으로 해야 합니다. 저기 id와 api key를 넣어주면 됩니다.
 
-포인트 4: bintray-release 버전!
+## 포인트 4: bintray-release 버전!
 
 대망의 Big 삽질 포인트. bintray-release 플러그인 레포에 가보면 버젼을 latest-version을 쓰라고 나와있습니다. 다른 참고자료들에는 대부분 0.8.0 버전이더라구요. 그래서 현재 시점에서는 동작을 하지 않는... ㅠㅠ
 
