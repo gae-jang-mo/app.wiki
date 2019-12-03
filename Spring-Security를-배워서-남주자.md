@@ -1,10 +1,24 @@
+목차
+
+[1. 스프링 시큐리티란?](#1.-스프링-시큐리티란?)
+
+[2. 스프링 시큐리티 구조]
+
+[3. 시작하기]
+
+[4. 테스트 방법]
+
+[5. Controller에서 활용]
+
 # 1. 스프링 시큐리티란?
 
 응용 프로그램 보안의 두 가지 주요 영역은 **Authentication, Authorization(또는 "access-control")** 입니다. 웹 애플리케이션인 경우 CSRF, XXS, 세션 변조, Clickjacking 등 다양한 웹 보안 관련 이슈에 대응하는 것도 반드시 필요합니다.
 
 스프링 시큐리티를 이용하면 개발시에 필요한 사용자의 인증, 권한, 보안 처리를 간단하지만 강력하게 구현 할 수 있습니다. 게다가 단 몇십줄의 코드만으로도 대형 웹서비스사와 비슷한 수준의 보안을 유지할 수 있다는 장점이 있습니다. 물론 진짜로 비슷한 수준을 유지하려면 적정 수준의 튜닝이 필요합니다.
 
-# 2. 시큐리티의 구조
+***
+
+# 2. 스프링 시큐리티 구조
 
 ## 2.1 ServletFilter에서 동작
 
@@ -21,6 +35,8 @@ Security와 관련한 서블릿 필터도 실제로는 연결된 여러 필터�
 이미지 출처: https://atin.tistory.com/590
 
 ## 2.2 SecurityContextHolder (추후 추가 예정)
+
+***
 
 # 3. 시작하기
 
@@ -87,6 +103,8 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter {
  `/events*/**` 
 - 일치: `/events`,  `/events/`,  `/events/1`, `/events/1/form?test=1`, `/events123`,  `/events123/456`
 
+***
+
 # 4. Test 방법
 ```java
 @SpringBootTest
@@ -143,6 +161,8 @@ class SampleControllerTest {
 `@WithAnonymousUser`는 비로그인 상태로 접근함을 명시하기 위해서 사용합니다. (따라서 굳이 넣어주지 않아도 됩니다)
 `@WithMockUser`는 인증과 인가를 위해서 사용하는데 이 때 User는 Mock 객체로, DB에 존재하지 않아도 됩니다. 따라서 필요한 경우가 아니면 `username`과 `password`를 입력해주지 않아도 됩니다. 
 따로 권한 테스트가 필요한 경우 `roles`를 통하여 권한을 설정해줄 수 있습니다.(default는 USER)
+
+***
 
 # 5. Controller에서 활용 (추후 업데이트 예정)
 ### 5.1 Principal 활용
