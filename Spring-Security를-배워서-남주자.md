@@ -3,18 +3,15 @@
 # 목차
 
 - [1. 스프링 시큐리티란?](#1-스프링-시큐리티란)
-
 - [2. 스프링 시큐리티 구조](#2-스프링-시큐리티-구조)
   - [2.1 ServletFilter에서 동작](#21-servletfilter에서-동작)
   - [2.2 SecurityContextHolder](#22-securitycontextholder)
-
 - [3. 시작하기](#3-시작하기)
   - [3.1 의존성 추가](#31-의존성-추가)
   - [3.2 WebSecurityConfigurerAdapter 상속](#32-webSecurityconfigureradapter-상속)
   - [3.3 설정 예시](#33-설정-예시)
   - [URL pattern 설정 방법](#url-pattern-설정-방법)
 - [4. 테스트 방법](#4-테스트-방법)
-
 - [5. Controller에서 활용](#5-controller에서-활용)
    - [5.1 Principal 활용](#51-principal-활용)
 
@@ -93,7 +90,7 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter {
 }
 ```
 
-### URL pattern 설정 방법 
+### 3.3.1 URL pattern 설정 방법 
 `.antMatchers("/admin/**")` 의 url 설정 방법
 - `?`는 단일 문자와 일치한다.
 - `*`는 /를 제외하는 0자 이상의 문자와 일치한다.
