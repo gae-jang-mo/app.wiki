@@ -11,7 +11,7 @@
   - [3.2 WebSecurityConfigurerAdapter 상속](#32-webSecurityconfigureradapter-상속)
   - [3.3 설정 예시](#33-설정-예시)
   - [URL pattern 설정 방법](#url-pattern-설정-방법)
-- [4. 테스트 방법](4-테스트-방법)
+- [4. 테스트 방법](#4-테스트-방법)
 
 - [5. Controller에서 활용](#5-controller에서-활용)
    - [5.1 Principal 활용](#51-principal-활용)
