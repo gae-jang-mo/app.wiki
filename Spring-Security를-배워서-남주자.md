@@ -1,14 +1,20 @@
 목차
 
-[1. 스프링 시큐리티란?](#1.-스프링-시큐리티란?)
+- [1. 스프링 시큐리티란?](#1-스프링-시큐리티란)
 
-[2. 스프링 시큐리티 구조]
+- [2. 스프링 시큐리티 구조](#2-스프링-시큐리티-구조)
+  - [2.1 ServletFilter에서 동작](#21-servletfilter에서-동작)
+  - [2.2 SecurityContextHolder](#22-securitycontextholder)
 
-[3. 시작하기]
+- [3. 시작하기](#3-시작하기)
+  -[3.1 의존성 추가](#31-의존성-추가)
+  -[3.2 WebSecurityConfigurerAdapter 상속](#32-webSecurityconfigureradapter-상속)
+  -[3.3 설정 예시](#33-설정-예시)
+  -[URL pattern 설정 방법](#url-pattern-설정-방법)
+- [4. 테스트 방법](4-테스트-방법)
 
-[4. 테스트 방법]
-
-[5. Controller에서 활용]
+- [5. Controller에서 활용](#5-controller에서-활용)
+  -[5.1 Principal 활용](#51-principal-활용)
 
 # 1. 스프링 시큐리티란?
 
@@ -34,7 +40,8 @@ Security와 관련한 서블릿 필터도 실제로는 연결된 여러 필터�
 ![SecurityFilterChain](https://user-images.githubusercontent.com/43020390/70059791-bc2e3500-1624-11ea-963e-a6d7a5be0db5.png)
 이미지 출처: https://atin.tistory.com/590
 
-## 2.2 SecurityContextHolder (추후 추가 예정)
+## 2.2 SecurityContextHolder 
+(추후 추가 예정)
 
 ***
 
@@ -105,7 +112,7 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter {
 
 ***
 
-# 4. Test 방법
+# 4. 테스트 방법
 ```java
 @SpringBootTest
 @AutoConfigureMockMvc
@@ -164,7 +171,8 @@ class SampleControllerTest {
 
 ***
 
-# 5. Controller에서 활용 (추후 업데이트 예정)
+# 5. Controller에서 활용 
+(추후 추가 업데이트 예정)
 ### 5.1 Principal 활용
 ```java
     @Controller
