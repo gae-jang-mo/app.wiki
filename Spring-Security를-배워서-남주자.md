@@ -52,18 +52,18 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter {
     protected void configure(final HttpSecurity http) throws Exception {
         http.authorizeRequests()   // 인가 설정
                 .antMatchers("/", "/info").permitAll()
-								.antMatchers(HttpMethod.POST, "/account/**").hasRole("USER")
+		.antMatchers(HttpMethod.POST, "/account/**").hasRole("USER")
                 .antMatchers("/admin/**").hasRole("ADMIN")
                 .antMatchers("/user/**").hasRole("USER")
                 .anyRequest().authenticated();
 
         http.formLogin().permitAll();
 
-				http.logout().logoutSuccessUrl("/");
+	http.logout().logoutSuccessUrl("/");
 
         http.httpBasic();
 
-				http.csrf().disable();
+	http.csrf().disable();
     }
 }
 ```
@@ -88,6 +88,61 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter {
 - 일치: `/events`,  `/events/`,  `/events/1`, `/events/1/form?test=1`, `/events123`,  `/events123/456`
 
 # 4. Test 방법
+```java
+@SpringBootTest
+@AutoConfigureMockMvc
+class SampleControllerTest {
+
+    @Autowired
+    private MockMvc mockMvc;
+
+    @Test
+    @WithAnonymousUser
+    void info_anonymous() throws Exception {
+        mockMvc.perform(get("/info"))
+                .andDo(print())
+                .andExpect(status().isOk());
+    }
+
+    @Test
+    @WithAnonymousUser
+    void user_anonymous() throws Exception {
+        mockMvc.perform(get("/user"))
+                .andDo(print())
+                .andExpect(status().isUnauthorized());
+    }
+
+    @Test
+    @WithMockUser
+    void user_user() throws Exception {
+        mockMvc.perform(get("/user"))
+                .andDo(print())
+                .andExpect(status().isOk());
+    }
+
+    @Test
+    @WithMockUser(roles = "USER")
+    void admin_user() throws Exception {
+        mockMvc.perform(get("/admin"))
+                .andDo(print())
+                .andExpect(status().isForbidden());
+    }
+
+    @Test
+    @WithMockUser(username = "daejun", roles = "ADMIN")
+    void admin_admin() throws Exception {
+        mockMvc.perform(get("/admin"))
+                .andDo(print())
+                .andExpect(status().isOk());
+    }
+}
+```
+예제 코드 : https://github.com/dpudpu/TIL/tree/master/springboot/security-exam
+
+인증과 인가가 필요한 경우를 위해서 spring-security-test는 `@WithAnonymousUser`, `@WithMockUser`를 제공합니다. 
+`@WithAnonymousUser`는 비로그인 상태로 접근함을 명시하기 위해서 사용합니다. (따라서 굳이 넣어주지 않아도 됩니다)
+`@WithMockUser`는 인증과 인가를 위해서 사용하는데 이 때 User는 Mock 객체로, DB에 존재하지 않아도 됩니다. 따라서 필요한 경우가 아니면 `username`과 `password`를 입력해주지 않아도 됩니다. 
+따로 권한 테스트가 필요한 경우 `roles`를 통하여 권한을 설정해줄 수 있습니다.(default는 USER)
 
 # 5. Controller에서 활용 (추후 업데이트 예정)
 ### 5.1 Principal 활용
