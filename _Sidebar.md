@@ -11,3 +11,4 @@
   - [Maven에 오픈소스 배포를 배워서 남주자](https://github.com/gae-jang-mo/app/wiki/Maven%EC%97%90-%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-%EB%B0%B0%ED%8F%AC%EB%A5%BC-%EB%B0%B0%EC%9B%8C%EC%84%9C-%EB%82%A8%EC%A3%BC%EC%9E%90)
   - [Spring Security를 배워서 남주자](https://github.com/gae-jang-mo/app/wiki/Spring-Security%EB%A5%BC-%EB%B0%B0%EC%9B%8C%EC%84%9C-%EB%82%A8%EC%A3%BC%EC%9E%90)
   - [MockMvc를 배워서 남주자](https://github.com/gae-jang-mo/app/wiki/MockMvc%EB%A5%BC-%EB%B0%B0%EC%9B%8C%EC%84%9C-%EB%82%A8%EC%A3%BC%EC%9E%90)
+  - [Oauto를 배워서 남주자](https://github.com/gae-jang-mo/app/wiki/Oauth%EB%A5%BC-%EB%B0%B0%EC%9B%8C%EC%84%9C-%EB%82%A8%EC%A3%BC%EC%9E%90)
