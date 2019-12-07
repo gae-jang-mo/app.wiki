@@ -15,6 +15,7 @@
   - [Spring Security를 배워서 남주자](https://github.com/gae-jang-mo/app/wiki/Spring-Security%EB%A5%BC-%EB%B0%B0%EC%9B%8C%EC%84%9C-%EB%82%A8%EC%A3%BC%EC%9E%90)
   - [MockMvc를 배워서 남주자](https://github.com/gae-jang-mo/app/wiki/MockMvc%EB%A5%BC-%EB%B0%B0%EC%9B%8C%EC%84%9C-%EB%82%A8%EC%A3%BC%EC%9E%90)
   - [Oauth를 배워서 남주자](https://github.com/gae-jang-mo/app/wiki/Oauth%EB%A5%BC-%EB%B0%B0%EC%9B%8C%EC%84%9C-%EB%82%A8%EC%A3%BC%EC%9E%90)
+  - [Spring Security OAuth2를 배워서 남주자](https://github.com/gae-jang-mo/app/wiki/Spring-Security-OAuth2)
 
 - **[TIPS]**
   - [코드 기본 템플릿 설정하기](https://github.com/gae-jang-mo/app/wiki/%EC%BD%94%EB%93%9C-%EA%B8%B0%EB%B3%B8-%ED%85%9C%ED%94%8C%EB%A6%BF-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
