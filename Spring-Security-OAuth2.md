@@ -30,7 +30,7 @@
 ### OAuth 설정
 
 사실상 Spring Security에서 OAuth2에서 필요한 설정을 대부분 해주고 있습니다.
-
+```java
     package org.springframework.security.config.oauth2.client;
     
     public enum CommonOAuth2Provider {
@@ -54,7 +54,7 @@
     
     	...
     }
-
+```
 이미 Spring Security가 위 `CommonOAuth2Provider` 처럼 OAuth 연동에 필요한 (github oauth의)기본 설정 정보를 다 만들어놔서 바로 사용할 수 있도록 제공하고 있습니다. 
 
 **Authorization Code Grant Flow**에서 이야기한 `Authorization Server`로 접근하기 위한 authorization-endpoint, Access Token을 발급받기 위한 uri, 인가를 받고 사용자 정보를 받기위한 userInfo-endpoint 등 `CommonOAuth2Provider.GITHUB` 에서 정의된 값으로 자동 설정된 것입니다.
@@ -75,7 +75,7 @@
                 client-secret: <클라이언트 SECRET>
 
 ### OAuth 적용
-
+```java
     @EnableWebSecurity
     public class SecurityConfig extends WebSecurityConfigurerAdapter {
     
@@ -88,7 +88,7 @@
                     .oauth2Login();            // 기본 oauth login 적용
         }
     }
-
+```
 `.oauth2Login()` 을 적용함으로써 Spring Security 에 새로운 필터가 두개가 추가됩니다.
 
 이 필터가 OAuth2 적용을 위한 설정과 통신을 담당하게 됩니다.
@@ -99,7 +99,7 @@
 위 **Authorization Code Grant Flow** 에서 (A), (B), (C) 까지 `User-Agent(브라우저)`와 `Authorization Server`간의 통신이었고 (D), (E)가 `Client`와 `Authorization / Resource Server`간의 통신입니다.
 
 *브라우저를 통한 통신은 그렇다 쳐도 서버간(`Client` - `Authorization Server`) 통신은 어떻게 이뤄질까?*
-
+```java
     package org.springframework.security.oauth2.client.endpoint;
     
     // Access Token 발급 과정
@@ -112,7 +112,7 @@
     		// post request 생성
     		// public T convert(S s) {
     		//	...
-    		//	기존에 Spring Security가 설정한 token uri 값을 불러와 uri 경로로 설정
+    		//	// 기존에 Spring Security가 설정한 token uri 값을 불러와 uri 경로로 설정
     		//	URI uri = UriComponentsBuilder.fromUriString(clientRegistration.getProviderDetails().getTokenUri())
     		//		.build()
     		//		.toUri();
@@ -137,11 +137,11 @@
     
     	...
     }
-
+```
 위 코드에 나와있다시피 `this.requestEntityConverter.convert(authorizationCodeGrantRequest);` 를 통해 Http Request를 Access Token을 발급받기 위한 요청 규약에 맞게 생성하고 `this.restOperations.exchange(request, OAuth2AccessTokenResponse.class);` 로 통신을 하게 됩니다.
 
 *`SecurityConfig` Spring Security 설정에서 `.oauth2Login()`만으로 설정해놨기 때문에 Default로 설정된 클래스`DefaultAuthorizationCodeTokenResponseClient`에 의해 oauth 인증 - 인가가 처리됩니다.*
-
+```java
     package org.springframework.security.oauth2.client.userinfo;
     
     public class DefaultOAuth2UserService {
@@ -174,9 +174,9 @@
     
     	...
     }
-
+```
 Access Token을 받아오는 방식과 비슷하게 `DefaultOAuth2UserService`에서 user-info-endpoint 경로로 사용자 정보를 받아옵니다.
-
+```java
     package org.springframework.security.oauth2.client.userinfo;
     
     public class OAuth2UserRequestEntityConverter {
@@ -202,9 +202,9 @@ Access Token을 받아오는 방식과 비슷하게 `DefaultOAuth2UserService`�
     	}
     	...
     }
-
+```
 `Client` - `Authorization Server` 통신 담당 클래스
-
+```java
     package org.springframework.security.oauth2.client.authentication;
     
     public class OAuth2LoginAuthenticationProvider implements AuthenticationProvider {
@@ -240,11 +240,11 @@ Access Token을 받아오는 방식과 비슷하게 `DefaultOAuth2UserService`�
     
     	...
     }
-
+```
 위에서 저장된`OAuth2LoginAuthenticationToken authenticationResult` 는 추후 여러 권한 값과 함께 `OAuth2AuthenticationToken` 클래스를 생성하고 SecurityContextHolder에 저장됩니다.
 
 SecurityContextHolder에 등록된 여러 컨텍스트들은 oauth 인증 - 인가 흐름에 맞는 생명주기로 관리됩니다.
-
+```java
     package com.gaejangmo.apiserver;
     
     @ResController
@@ -258,5 +258,5 @@ SecurityContextHolder에 등록된 여러 컨텍스트들은 oauth 인증 - 인�
     			return null;
       }
     }
-
+```
 그래서 위와 같이 우리는 컨트롤러에서 oauth 인가된 사용자 정보를 관리하는 `OAuth2AuthenticationToken` 객체를 바로 사용할 수 있습니다.
