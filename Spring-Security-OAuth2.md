@@ -250,12 +250,13 @@ SecurityContextHolder에 등록된 여러 컨텍스트들은 oauth 인증 - 인�
     @ResController
     public class Controller {
     
-    	@GetMapping("/access_token")
+      @GetMapping("/access_token")
       public String index(OAuth2AuthenticationToken authenticationToken) {
-    			// SecurityContextHolder에 저장된 사용자 정보 사용
-          log.info("authenticationToken {}", authenticationToken);
+
+    	// SecurityContextHolder에 저장된 사용자 정보 사용
+        log.info("authenticationToken {}", authenticationToken);
     
-    			return null;
+    	return null;
       }
     }
 ```
