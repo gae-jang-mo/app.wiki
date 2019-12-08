@@ -144,7 +144,7 @@
 ```java
     package org.springframework.security.oauth2.client.userinfo;
     
-    public class DefaultOAuth2UserService {
+    public class DefaultOAuth2UserService implements OAuth2UserService<OAuth2UserRequest, OAuth2User> {
     	...
     	@Override
     	public OAuth2User loadUser(OAuth2UserRequest userRequest) throws OAuth2AuthenticationException {
