@@ -1,5 +1,7 @@
 # Spring Config Server 구축하기
 
+![cloudconfig 001](https://user-images.githubusercontent.com/20608121/70406377-db452080-1a83-11ea-90fc-dad0a6786b8b.jpeg)
+
 implementation 'org.springframework.cloud:spring-cloud-config-server'
 
 config server 의존성을 추가합니다.
