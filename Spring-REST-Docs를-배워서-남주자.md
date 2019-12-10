@@ -281,6 +281,11 @@ Spring REST Docs 에서 asciidoc를 사용하는 가장 큰 이유다. -> 다양
                                   parameterWithName("productName").description("찾으려는 Product의 이름")
                           )))
 ```
+>그외 snippet을 생성하는 방식(request fields, response fields, path parameters, request body, response body 등)은 레퍼런스로 찾아보자.
+
+[레퍼런스](https://docs.spring.io/spring-restdocs/docs/2.0.4.RELEASE/reference/html5/)
+
+
 *build/generated-snippets/post/request-parameters.adoc*
 
 <img width="379" alt="스크린샷 2019-12-10 오후 8 51 56" src="https://user-images.githubusercontent.com/30451129/70528594-e9816280-1b91-11ea-83e5-423ec23bf307.png">
