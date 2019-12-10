@@ -18,6 +18,7 @@
   - [Oauth를 배워서 남주자](https://github.com/gae-jang-mo/app/wiki/Oauth%EB%A5%BC-%EB%B0%B0%EC%9B%8C%EC%84%9C-%EB%82%A8%EC%A3%BC%EC%9E%90)
   - [Spring Security OAuth2를 배워서 남주자](https://github.com/gae-jang-mo/app/wiki/Spring-Security-OAuth2)
   - [Spring Cloud Config를 배워서 남주자](https://github.com/gae-jang-mo/app/wiki/Spring-Cloud-Config%EB%A5%BC-%EB%B0%B0%EC%9B%8C%EC%84%9C-%EB%82%A8%EC%A3%BC%EC%9E%90)
+  - [Properties 자동반영을 배워서 남주자](https://github.com/gae-jang-mo/app/wiki/%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95-%EC%9E%90%EB%8F%99-%EB%B0%98%EC%98%81%EC%9D%84-%EB%B0%B0%EC%9B%8C%EC%84%9C-%EB%82%A8%EC%A3%BC%EC%9E%90)
 
 - **[TIPS]**
   - [코드 기본 템플릿 설정하기](https://github.com/gae-jang-mo/app/wiki/%EC%BD%94%EB%93%9C-%EA%B8%B0%EB%B3%B8-%ED%85%9C%ED%94%8C%EB%A6%BF-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
