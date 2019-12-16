@@ -24,6 +24,7 @@
   - [Spring Cloud Config를 배워서 남주자](https://github.com/gae-jang-mo/app/wiki/Spring-Cloud-Config%EB%A5%BC-%EB%B0%B0%EC%9B%8C%EC%84%9C-%EB%82%A8%EC%A3%BC%EC%9E%90)
   - [Properties 자동반영을 배워서 남주자](https://github.com/gae-jang-mo/app/wiki/%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95-%EC%9E%90%EB%8F%99-%EB%B0%98%EC%98%81%EC%9D%84-%EB%B0%B0%EC%9B%8C%EC%84%9C-%EB%82%A8%EC%A3%BC%EC%9E%90)
   - [Profiles 설정 삽질을 배워서 남주자](https://github.com/gae-jang-mo/app/wiki/Spring-Profiles-%EC%84%A4%EC%A0%95-%EC%82%BD%EC%A7%88%EC%9D%84-%EB%B0%B0%EC%9B%8C%EC%84%9C-%EB%82%A8%EC%A3%BC%EC%9E%90)
+  - [Docker로 띄운 Jenkins에서 vue 패키징 후 jar 배포를 배워서 남주자] (https://github.com/gae-jang-mo/app/wiki/Docker%EB%A1%9C-%EB%9D%84%EC%9A%B4-Jenkins%EC%97%90%EC%84%9C-vue-%ED%8C%A8%ED%82%A4%EC%A7%95-%ED%9B%84-jar-%EB%B0%B0%ED%8F%AC%EB%A5%BC-%EB%B0%B0%EC%9B%8C%EC%84%9C-%EB%82%A8%EC%A3%BC%EC%9E%90)
 
 - **[TIPS]**
   - [코드 기본 템플릿 설정하기](https://github.com/gae-jang-mo/app/wiki/%EC%BD%94%EB%93%9C-%EA%B8%B0%EB%B3%B8-%ED%85%9C%ED%94%8C%EB%A6%BF-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
