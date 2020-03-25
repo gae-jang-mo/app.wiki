@@ -261,3 +261,6 @@ SecurityContextHolder에 등록된 여러 컨텍스트들은 oauth 인증 - 인�
     }
 ```
 그래서 위와 같이 우리는 컨트롤러에서 oauth 인가된 사용자 정보를 관리하는 `OAuth2AuthenticationToken` 객체를 바로 사용할 수 있습니다.
+
+### reference
+* https://tools.ietf.org/html/rfc6749
