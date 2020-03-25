@@ -203,7 +203,8 @@ Access Token을 받아오는 방식과 비슷하게 `DefaultOAuth2UserService`�
     	...
     }
 ```
-`Client` - `Authorization Server` 통신 담당 클래스
+`Client` - `Authorization Server` 통신 담당 클래스    
+*위에서 설명한 Access Token 발급 로직, 사용자 정보 조회 로직을 호출하는 클래스다.*
 ```java
     package org.springframework.security.oauth2.client.authentication;
     
@@ -214,12 +215,27 @@ Access Token을 받아오는 방식과 비슷하게 `DefaultOAuth2UserService`�
     	public Authentication authenticate(Authentication authentication) throws AuthenticationException {
     		
     		...
-    
-    		// access token 발급
+                OAuth2AccessTokenResponse accessTokenResponse;
+		try {
+			OAuth2AuthorizationExchangeValidator.validate(
+					authorizationCodeAuthentication.getAuthorizationExchange());
+                        
+                        // access token 발급
+			accessTokenResponse = this.accessTokenResponseClient.getTokenResponse(
+					new OAuth2AuthorizationCodeGrantRequest(
+							authorizationCodeAuthentication.getClientRegistration(),
+							authorizationCodeAuthentication.getAuthorizationExchange()));
+
+		} catch (OAuth2AuthorizationException ex) {
+			OAuth2Error oauth2Error = ex.getError();
+			throw new OAuth2AuthenticationException(oauth2Error, oauth2Error.toString());
+		}
+
+                // 위에서 받아온 accessToken 추출
     		OAuth2AccessToken accessToken = accessTokenResponse.getAccessToken();
     		Map<String, Object> additionalParameters = accessTokenResponse.getAdditionalParameters();
     
-    		// 인가된 사용자 정보 가져옴
+    		// 인가된 사용자 정보 가져옴 with accessToken
     		OAuth2User oauth2User = this.userService.loadUser(new OAuth2UserRequest(
     				authorizationCodeAuthentication.getClientRegistration(), accessToken, additionalParameters));
     
